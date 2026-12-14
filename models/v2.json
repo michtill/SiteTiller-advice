@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "revision": 7,
-  "date": "2026-11-30",
+  "revision": 8,
+  "date": "2026-12-14",
   "default": "performance",
   "sets": {
     "performance": {
@@ -71,7 +71,7 @@
         "escalation": [
           {
             "provider": "openai",
-            "model": "gpt-6.2-astra",
+            "model": "gpt-6.3-astra",
             "effort": "high"
           },
           {
@@ -94,7 +94,7 @@
           },
           {
             "provider": "gemini",
-            "model": "gemini-3-pro-image"
+            "model": "gemini-nano-banana-3"
           }
         ],
         "fast": [
@@ -104,7 +104,7 @@
           },
           {
             "provider": "gemini",
-            "model": "gemini-nano-banana-2.1"
+            "model": "gemini-nano-banana-3"
           },
           {
             "provider": "gemini",
@@ -187,7 +187,7 @@
         "precise": [
           {
             "provider": "gemini",
-            "model": "gemini-nano-banana-2.1"
+            "model": "gemini-nano-banana-3"
           },
           {
             "provider": "openai",
@@ -197,7 +197,7 @@
         "fast": [
           {
             "provider": "gemini",
-            "model": "gemini-nano-banana-2.1"
+            "model": "gemini-nano-banana-3"
           },
           {
             "provider": "openai",
